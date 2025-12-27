@@ -1,0 +1,9 @@
+dataset,model,feature_type,use_polynomial,use_binning,use_target_encoding,accuracy,f1,roc_auc,timestamp
+Adult Income,LogisticRegression,raw,False,False,False,0.8184,0.522,0.8377,2025-12-27 12:37:23
+Adult Income,RandomForestClassifier,raw,False,False,False,0.8027,,0.829,2025-12-27 12:46:07
+Adult Income,RandomForestClassifier,raw,False,False,False,0.8027,,0.829,2025-12-27 12:46:47
+Adult Income,GradientBoostingClassifier,engineered,True,True,False,0.8463,,0.8763,2025-12-27 12:47:42
+Adult Income,GradientBoostingClassifier,engineered,True,True,False,0.8463,,0.8763,2025-12-27 12:49:28
+Adult Income,RandomForestClassifier,raw,False,False,False,0.8027,,0.829,2025-12-27 12:53:44
+Adult Income,RandomForestClassifier,raw,False,False,False,0.8027,,0.829,2025-12-27 12:59:59
+Adult Income,GradientBoostingClassifier,engineered,True,True,False,0.8463,,0.8763,2025-12-27 13:01:08

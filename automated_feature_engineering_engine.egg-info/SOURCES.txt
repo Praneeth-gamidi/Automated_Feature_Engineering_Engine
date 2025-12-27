@@ -1,0 +1,15 @@
+README.md
+setup.py
+afe_engine/__init__.py
+afe_engine/data_loader.py
+afe_engine/feature_generation.py
+afe_engine/feature_scoring.py
+afe_engine/feature_selection.py
+afe_engine/pipeline.py
+afe_engine/results_logger.py
+automated_feature_engineering_engine.egg-info/PKG-INFO
+automated_feature_engineering_engine.egg-info/SOURCES.txt
+automated_feature_engineering_engine.egg-info/dependency_links.txt
+automated_feature_engineering_engine.egg-info/requires.txt
+automated_feature_engineering_engine.egg-info/top_level.txt
+tests/test_engine.py

@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: automated-feature-engineering-engine
+Version: 0.1.0
+Summary: Automated Feature Engineering Engine for tabular data using Featuretools and scikit-learn
+Author: G.N.V.D. Praneeth
+Requires-Python: >=3.8
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: featuretools
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
